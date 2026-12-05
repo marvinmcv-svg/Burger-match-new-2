@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Burger Match · Making burgers great again · Smash burgers en Santa Cruz de la Sierra</title>
+  <meta name="description" content="Smash burgers en Santa Cruz de la Sierra desde 2020. Pedí delivery o pick-up por WhatsApp o con Match·IA en Equipetrol, Beni, Radial 19 y La Chonta. Abiertos todos los días." />
+  <link rel="canonical" href="https://burgermatchbolivia-new.vercel.app/" />
+  <meta name="theme-color" content="#FFDF01" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:locale" content="es_BO" />
+  <meta property="og:site_name" content="Burger Match" />
+  <meta property="og:title" content="Burger Match · Making burgers great again" />
+  <meta property="og:description" content="Smash burgers en Santa Cruz. 4 sucursales, abiertos todos los días. Pedí por WhatsApp." />
+  <meta property="og:url" content="https://burgermatchbolivia-new.vercel.app/" />
+  <meta property="og:image" content="https://burgermatchbolivia-new.vercel.app/assets/brand/burgermatch-logo-share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="1200" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700;800&family=Permanent+Marker&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/assets/img/hero-stack.webp" fetchpriority="high" />
+  <link rel="stylesheet" href="/css/styles.css" />
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Restaurant","name":"Burger Match","servesCuisine":["Hamburguesas","Smash burgers"],"priceRange":"Bs 12–68","url":"https://burgermatchbolivia-new.vercel.app/","image":"https://burgermatchbolivia-new.vercel.app/assets/brand/burgermatch-logo-share.jpg","address":{"@type":"PostalAddress","addressLocality":"Santa Cruz de la Sierra","addressCountry":"BO"},"sameAs":["https://www.instagram.com/burgermatch_bo/","https://youtube.com/@burgermatch","https://linktr.ee/BurgerMatch"],"hasMenu":"https://drive.google.com/file/d/1cHcZsbsKMA-pwAWGwDqM6ik3kCBnjVIh/view"}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#menu">Saltar al menú</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <!-- ============ TICKER ============ -->
+  <div class="tick" aria-label="Novedades"><div class="tick__track" data-ticker></div></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="hdr" id="hdr">
+    <div class="hdr__in">
+      <a class="brand" href="#top" aria-label="Burger Match, inicio">
+        <img src="/assets/img/logo.png" alt="" width="44" height="44" />
+        <span class="brand__word">Burger Match</span>
+      </a>
+      <nav class="pillnav" aria-label="Principal">
+        <a href="#menu">Menú</a>
+        <a href="#combos-tab" data-tab-go="combos">Combos</a>
+        <a href="#nuevo">Lo nuevo</a>
+        <a href="#pedir">Pedir</a>
+        <a href="#sucursales">Sucursales</a>
+        <button class="pillnav__ai" data-chat-open>Match·IA ✨</button>
+      </nav>
+      <div class="hdr__right">
+        <a class="hdr__open" href="#sucursales"><i class="pulse" aria-hidden="true"></i><span data-open-count>— abiertas</span></a>
+        <button class="ibtn" data-chat-open aria-label="Ayuda: hablar con Match·IA">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/><circle cx="9" cy="9.6" r="1"/><circle cx="12" cy="9.6" r="1"/><circle cx="15" cy="9.6" r="1"/></svg>
+        </button>
+        <button class="hdr__cart" data-cart-open aria-label="Ver mi pedido">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11.2A2 2 0 0 1 15.8 21H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          <span data-cart-total-h>Pedido</span><b class="count" data-cart-count hidden>0</b>
+        </button>
+        <button class="hdr__burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav" data-mnav><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mnav" id="mnav" hidden>
+    <nav aria-label="Menú móvil">
+      <a href="#menu">Menú</a><a href="#combos-tab" data-tab-go="combos">Combos</a><a href="#nuevo">Lo nuevo</a><a href="#pedir">Pedir</a><a href="#sucursales">Sucursales</a><a href="#historia">Historia</a>
+      <button data-chat-open>Match·IA ✨</button>
+    </nav>
+  </div>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__sentinel" aria-hidden="true"></div>
+      <div class="wrap hero__wrap">
+        <div class="rule" aria-hidden="true"></div>
+        <p class="hero__eyebrow"><span>Making burgers</span><span class="bm">BM</span><span>Great again</span></p>
+        <h1 id="hero-title" class="hero__title"><span class="line"><span>Real good</span></span><span class="line"><span>burgers</span></span></h1>
+        <div class="rule" aria-hidden="true"></div>
+
+        <div class="hero__stage">
+          <div class="hero__copy">
+            <p class="hero__lede">Smash burgers con costra perfecta, cheddar derretido y salsa Match. Desde 2020 en Santa Cruz de la Sierra.</p>
+            <div class="hero__ctas">
+              <button class="btn btn--ink btn--lg" data-checkout-open>Pedí ahora <span aria-hidden="true">→</span></button>
+              <a class="btn btn--line btn--lg" href="#menu">Ver el menú</a>
+            </div>
+            <ul class="hero__facts">
+              <li><b>4</b> sucursales</li>
+              <li><b>7</b> días a la semana</li>
+              <li><b>120 g</b> smasheados</li>
+            </ul>
+          </div>
+
+          <figure class="hero__reel">
+            <video src="/assets/hero/bigmatch-hd.mp4" poster="/assets/hero/bigmatch-hd.webp" autoplay muted loop playsinline preload="auto" aria-label="Smash de la Big Match en la plancha"></video>
+            <figcaption>Big Match · Bs 68</figcaption>
+          </figure>
+
+          <div class="hero__stack">
+            <img src="/assets/img/hero-stack.webp" alt="Tres hamburguesas clásicas de Burger Match apiladas" width="900" height="701" fetchpriority="high" />
+            <div class="sticker" aria-hidden="true">
+              <svg viewBox="0 0 200 200"><defs><path id="ring" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><text><textPath href="#ring">SINCE 2020 · BURGER MATCH · SANTA CRUZ ·</textPath></text></svg>
+              <b>BM</b>
+            </div>
+          </div>
+        </div>
+
+        <!-- quick order bar -->
+        <form class="qbar" data-qbar>
+          <div class="seg" role="radiogroup" aria-label="Tipo de pedido">
+            <button type="button" role="radio" aria-checked="true" data-service="delivery">Delivery</button>
+            <button type="button" role="radio" aria-checked="false" data-service="pickup">Pick-up</button>
+          </div>
+          <label class="visually-hidden" for="qb-branch">Sucursal</label>
+          <select id="qb-branch" data-branch-select></select>
+          <button class="btn btn--yellow" type="submit">Armar mi pedido →</button>
+          <p class="qbar__status" data-open-line></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- marquee -->
+    <div class="marquee" aria-hidden="true"><div class="marquee__track" data-marquee></div></div>
+
+    <!-- ============ LO NUEVO (bento) ============ -->
+    <section class="nuevo" id="nuevo" aria-labelledby="nuevo-title">
+      <div class="wrap">
+        <header class="shead shead--row">
+          <div>
+            <p class="eyebrow">Lo nuevo en BM</p>
+            <h2 id="nuevo-title" class="display" data-split>Lo que <span class="hl">está pegando</span></h2>
+          </div>
+          <a class="ulink" href="https://www.instagram.com/burgermatch_bo/" target="_blank" rel="noopener">Más en Instagram ↗</a>
+        </header>
+        <div class="bento">
+          <article class="tile tile--bag reveal">
+            <video data-lazy-video src="/assets/video/bigbag-tile.mp4" poster="/assets/video/bigbag-tile.webp" muted loop playsinline preload="none" aria-label="Las tres clásicas de la Big Bag"></video>
+            <div class="tile__body">
+              <span class="tag">Good Deal Department 🤝🏼</span>
+              <h3>Combo Big Bag</h3>
+              <p>Tres de nuestras clásicas en una sola bolsa. Para compartir o para no tener que elegir.</p>
+              <button class="btn btn--yellow" data-funnel-note="Quiero el Combo Big Bag 🍔🍔🍔">Pedila · precio por WhatsApp</button>
+            </div>
+          </article>
+          <article class="tile tile--melosa reveal">
+            <img src="/assets/img/crop-melosa.webp" alt="La Melosa: doble medallón, mozzarella y mermelada de tocino" width="1200" height="756" loading="lazy" />
+            <div class="tile__body">
+              <span class="tag tag--red">Nueva en el menú</span>
+              <h3>La Melosa</h3>
+              <p>Mozzarella, mermelada de tocino y mayo japonesa. Con o sin jalapeños.</p>
+              <button class="btn btn--ink btn--sm" data-funnel-note="Quiero La Melosa ❤️‍🔥">Quiero La Melosa</button>
+            </div>
+          </article>
+          <article class="tile tile--combo reveal">
+            <div class="tile__num"><small>+Bs</small>22</div>
+            <div class="tile__body">
+              <h3>Hacela combo</h3>
+              <p>Papas regular + gaseosa con cualquier burger. Por separado son Bs 27.</p>
+              <a class="btn btn--ink btn--sm" href="#combos-tab" data-tab-go="combos">Ver combos</a>
+            </div>
+            <img class="tile__fries" src="/assets/menu/papas.webp" alt="" width="720" height="540" loading="lazy" />
+          </article>
+          <article class="tile tile--match reveal">
+            <img src="/assets/menu/big-match.webp" alt="Big Match: doble medallón con cheddar" width="720" height="540" loading="lazy" />
+            <div class="tile__body">
+              <span class="tag">La firma de la casa</span>
+              <h3>Big Match</h3>
+              <div class="tile__foot"><b class="price">Bs 68</b><button class="btn btn--yellow btn--sm" data-product="big-match">Agregar</button></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <header class="shead">
+          <p class="eyebrow">Menú oficial · since 2020</p>
+          <h2 id="menu-title" class="display" data-split>El <span class="hl">menú</span></h2>
+          <p class="sub">Pan brioche y medallón de 120 g smasheado. Elegí simple o doble y hacela combo por Bs 22 más.</p>
+        </header>
+        <div class="menu__bar">
+          <div class="tabs" role="tablist" aria-label="Categorías" data-tabs></div>
+          <div class="size" role="radiogroup" aria-label="Tamaño" data-size-toggle>
+            <button role="radio" aria-checked="true" data-size="simple">Simple</button>
+            <button role="radio" aria-checked="false" data-size="doble">Doble</button>
+            <i aria-hidden="true"></i>
+          </div>
+        </div>
+        <div id="combos-tab" data-menu-panels></div>
+        <p class="disclaimer">Precios en bolivianos según el menú oficial de BM Equipetrol; pueden variar por sucursal y en apps de delivery. Imágenes referenciales. Si tenés alguna alergia o restricción, consultá a la sucursal antes de pedir: no contamos con información de alérgenos publicada.</p>
+      </div>
+    </section>
+
+    <!-- ============ PEDIR ============ -->
+    <section class="pedir" id="pedir" aria-labelledby="pedir-title">
+      <div class="wrap pedir__grid">
+        <div>
+          <header class="shead">
+            <p class="eyebrow">Pedí en segundos</p>
+            <h2 id="pedir-title" class="display" data-split>Directo al <span class="hl">WhatsApp</span> de tu sucursal</h2>
+            <p class="sub">Armá tu pedido, elegí delivery o pick-up y te lo mandamos listo para enviar. Sin apps, sin registro.</p>
+          </header>
+          <div class="ways">
+            <button class="way way--main" data-checkout-open="delivery"><b>🛵 Delivery</b><span>Te lo llevamos</span></button>
+            <button class="way way--main" data-checkout-open="pickup"><b>🏃 Pick-up</b><span>Pasás a recoger sin esperar</span></button>
+            <button class="way" data-event-open><b>🍔 Mesa o evento</b><span>Cumple, after office, equipo</span></button>
+            <button class="way" data-chat-open><b>💬 Preguntale a Match·IA</b><span>Te ayuda a elegir y pedir</span></button>
+          </div>
+          <div class="again" data-again hidden></div>
+          <ol class="howto">
+            <li><span>1</span>Elegí tus burgers</li>
+            <li><span>2</span>Delivery o pick-up</li>
+            <li><span>3</span>Enviá por WhatsApp</li>
+          </ol>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="phone__notch"></div>
+          <div class="phone__top"><img src="/assets/img/logo.png" alt="" width="34" height="34" loading="lazy" /><div><b data-phone-to>BM Equipetrol</b><small>en línea</small></div></div>
+          <div class="phone__chat">
+            <div class="bubble bubble--in">¡Hola! Bienvenid@ a Burger Match 🍔 ¿Qué se te antoja hoy?</div>
+            <div class="bubble bubble--out" data-phone-msg>Agregá algo del menú y tu pedido aparece acá 👀</div>
+          </div>
+          <div class="phone__bar"><span>Mensaje</span><i>➤</i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SUCURSALES ============ -->
+    <section class="branches" id="sucursales" aria-labelledby="br-title">
+      <div class="wrap">
+        <header class="shead shead--row">
+          <div>
+            <p class="eyebrow"><span class="clockpill" data-clock></span></p>
+            <h2 id="br-title" class="display" data-split>4 sucursales. <span class="hl">Cero excusas.</span></h2>
+          </div>
+          <p class="sub">Lunes a lunes de 18:00 a 23:00. En BM Equipetrol, horario continuo de 11:00 a 23:00.</p>
+        </header>
+        <div class="br-grid" data-branches></div>
+        <div class="inside">
+          <figure class="reveal"><img src="/assets/img/inside-plancha.webp" alt="Medallones smasheándose en la plancha de Burger Match" width="720" height="600" loading="lazy" /><figcaption>La plancha</figcaption></figure>
+          <figure class="reveal"><img src="/assets/img/inside-cocina.webp" alt="Salsa Match sobre el pan brioche" width="720" height="600" loading="lazy" /><figcaption>La salsa Match</figcaption></figure>
+          <figure class="reveal"><img src="/assets/img/inside-equipo.webp" alt="Equipo de Burger Match tomando un pedido" width="720" height="600" loading="lazy" /><figcaption>El equipo</figcaption></figure>
+        </div>
+      </div>
+      <div class="delivery-band"><div class="wrap"><b>🛵 Delivery</b><span data-delivery-text></span></div></div>
+    </section>
+
+    <!-- ============ REELS ============ -->
+    <section class="reels" aria-labelledby="reels-title">
+      <div class="wrap reels__head">
+        <div>
+          <p class="eyebrow">Straight from the grill</p>
+          <h2 id="reels-title" class="display" data-split>Sin filtros. <span class="hl">Sin stock photos.</span></h2>
+        </div>
+        <div class="reels__arrows"><button class="rbtn" data-reel-prev aria-label="Anterior">←</button><button class="rbtn" data-reel-next aria-label="Siguiente">→</button></div>
+      </div>
+      <div class="rail reels__rail" data-reels tabindex="0" aria-label="Videos de Burger Match"></div>
+    </section>
+
+    <!-- ============ CLUB ============ -->
+    <section class="club" aria-labelledby="club-title">
+      <div class="wrap club__grid">
+        <figure class="club__img reveal"><img src="/assets/img/poster-tbmc.webp" alt="Dos miembros de The Burger Matchers Club mordiendo la misma burger" width="1200" height="1500" loading="lazy" /></figure>
+        <div>
+          <p class="eyebrow">Bienvenid@ a</p>
+          <h2 id="club-title" class="display" data-split>The Burger <span class="hl">Matchers Club</span></h2>
+          <p class="sub">Los primeros en probar cada lanzamiento, merch exclusiva y acceso a nuestros Close Friends.</p>
+          <ol class="club__steps" data-club></ol>
+          <a class="btn btn--ink" href="https://www.instagram.com/burgermatch_bo/" target="_blank" rel="noopener">Seguinos para la próxima convocatoria</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section class="story" id="historia" aria-labelledby="story-title">
+      <div class="wrap story__grid">
+        <div class="story__video reveal"><video data-lazy-video src="/assets/video/process.mp4" poster="/assets/video/process.webp" muted loop playsinline preload="none" aria-label="Cómo hacemos nuestras burgers"></video></div>
+        <div>
+          <p class="eyebrow" data-story-eyebrow></p>
+          <h2 id="story-title" class="display" data-split>Making burgers <span class="hl">great again</span></h2>
+          <div data-story-text></div>
+          <ol class="timeline" data-timeline></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEED ============ -->
+    <section class="feed" aria-labelledby="feed-title">
+      <div class="wrap">
+        <header class="shead shead--row">
+          <h2 id="feed-title" class="display" data-split>Seguinos en <span class="hl">Instagram</span></h2>
+          <a class="btn btn--ink" href="https://www.instagram.com/burgermatch_bo/" target="_blank" rel="noopener">@burgermatch_bo ↗</a>
+        </header>
+        <div class="feed__grid" data-feed></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot">
+    <div class="stripes" aria-hidden="true"></div>
+    <div class="wrap foot__top">
+      <p class="foot__sign">¡Nos vemos en<br/>Burger Match!</p>
+      <div class="foot__cols">
+        <div><h3>Pedir</h3><ul><li><button data-checkout-open>Armar mi pedido</button></li><li><button data-chat-open>Pedir con Match·IA</button></li><li><a href="#menu">Menú</a></li><li><a href="https://drive.google.com/file/d/1cHcZsbsKMA-pwAWGwDqM6ik3kCBnjVIh/view" target="_blank" rel="noopener">Menú PDF ↗</a></li></ul></div>
+        <div><h3>Sucursales</h3><ul data-foot-branches></ul></div>
+        <div><h3>Burger Match</h3><ul><li><a href="#historia">Historia</a></li><li><a href="https://www.instagram.com/burgermatch_bo/" target="_blank" rel="noopener">Instagram ↗</a></li><li><a href="https://youtube.com/@burgermatch" target="_blank" rel="noopener">YouTube ↗</a></li><li><a href="https://linktr.ee/BurgerMatch" target="_blank" rel="noopener">Linktree ↗</a></li></ul></div>
+        <div><h3>Legal</h3><ul><li><a href="/terminos">Términos y condiciones</a></li><li><a href="/privacidad">Política de privacidad</a></li><li><button data-consent-open>Preferencias de datos</button></li></ul></div>
+      </div>
+    </div>
+    <div class="wrap foot__legal">
+      <p><b>Avisos.</b> Precios en bolivianos (Bs), sujetos a cambios y a disponibilidad de cada sucursal; pueden variar en apps de delivery. Las imágenes son referenciales. Los pedidos se confirman cuando la sucursal responde por WhatsApp; el costo de delivery y los medios de pago se coordinan con la sucursal. Promociones válidas mientras haya stock y según sus condiciones; algunas no aplican en PedidosYa. No contamos con información de alérgenos publicada: ante alergias o restricciones, consultá a la sucursal. Match·IA es un asistente de inteligencia artificial y puede equivocarse; revisá tu pedido antes de enviarlo. WhatsApp es un servicio de Meta Platforms; Burger Match no está afiliado a Meta.</p>
+      <p class="foot__meta">© <span data-year>2026</span> Burger Match · Santa Cruz de la Sierra, Bolivia · <a href="/terminos">Términos</a> · <a href="/privacidad">Privacidad</a></p>
+    </div>
+  </footer>
+
+  <!-- ============ STICKY CART BAR ============ -->
+  <button class="cartbar" data-cart-open data-cartbar hidden>
+    <span class="cartbar__n" data-cartbar-n>0</span>
+    <span class="cartbar__t">Ver mi pedido</span>
+    <b data-cartbar-total>Bs 0</b>
+  </button>
+
+  <!-- ============ PRODUCT SHEET ============ -->
+  <dialog class="sheet" data-sheet aria-labelledby="sheet-title">
+    <form method="dialog" class="sheet__in" data-sheet-form>
+      <button class="x" value="close" aria-label="Cerrar">✕</button>
+      <div class="sheet__media" data-sheet-media></div>
+      <div class="sheet__body">
+        <h2 id="sheet-title" data-sheet-title></h2>
+        <p data-sheet-desc></p>
+        <div class="sheet__group" data-sheet-sizes></div>
+        <label class="combo-toggle" data-sheet-combo>
+          <input type="checkbox" />
+          <span class="combo-toggle__box"><b>Hacela combo</b><small>Papas regular + gaseosa · ahorrás Bs 5</small></span>
+          <em>+Bs 22</em>
+        </label>
+        <div class="sheet__foot">
+          <div class="qty qty--lg"><button type="button" data-sq="-1" aria-label="Menos">−</button><span data-sheet-qty>1</span><button type="button" data-sq="1" aria-label="Más">+</button></div>
+          <button type="button" class="btn btn--ink btn--lg" data-sheet-add>Agregar · <span data-sheet-total>Bs 0</span></button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ============ CHECKOUT DRAWER ============ -->
+  <div class="scrim" data-scrim hidden></div>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="co-title" data-drawer hidden>
+    <header class="drawer__head"><h2 id="co-title">Tu pedido</h2><button class="x" data-cart-close aria-label="Cerrar">✕</button></header>
+    <form class="drawer__body" data-checkout novalidate>
+      <section class="co-block">
+        <div data-cart-lines></div>
+        <div class="co-upsell" data-upsell hidden></div>
+        <button type="button" class="ulink co-more" data-cart-close data-goto="#menu">+ Agregar más del menú</button>
+      </section>
+
+      <section class="co-block" data-need-items>
+        <h3>¿Cómo lo querés?</h3>
+        <div class="seg seg--co" role="radiogroup" aria-label="Tipo de pedido">
+          <button type="button" role="radio" aria-checked="true" data-co-service="delivery">🛵 Delivery</button>
+          <button type="button" role="radio" aria-checked="false" data-co-service="pickup">🏃 Pick-up</button>
+        </div>
+      </section>
+
+      <section class="co-block" data-need-items>
+        <h3>Sucursal</h3>
+        <div class="chips chips--branch" data-co-branches role="radiogroup" aria-label="Sucursal"></div>
+      </section>
+
+      <section class="co-block" data-need-items>
+        <h3>¿Para cuándo?</h3>
+        <div class="chips" data-co-times role="radiogroup" aria-label="Hora"></div>
+      </section>
+
+      <section class="co-block" data-need-items>
+        <h3>Tus datos</h3>
+        <div class="frow">
+          <label class="field"><span>Nombre</span><input name="name" autocomplete="given-name" required /></label>
+          <label class="field"><span>WhatsApp</span><input name="phone" inputmode="tel" autocomplete="tel" placeholder="7xxxxxxx" required /></label>
+        </div>
+        <div data-co-delivery>
+          <label class="field"><span>Dirección</span><input name="address" autocomplete="street-address" placeholder="Calle, número, barrio" /></label>
+          <div class="frow">
+            <label class="field"><span>Referencia</span><input name="reference" placeholder="Portón negro, frente al súper…" /></label>
+            <div class="field"><span>Ubicación</span><button type="button" class="btn btn--line btn--block" data-geo>📍 Usar mi ubicación</button></div>
+          </div>
+        </div>
+        <label class="field"><span>Nota (opcional)</span><textarea name="note" rows="2" placeholder="Sin pepinillos, salsa aparte…"></textarea></label>
+        <label class="check"><input type="checkbox" name="remember" /> <span>Recordar mis datos en este dispositivo</span></label>
+      </section>
+      <p class="co-err" role="alert" data-co-err></p>
+      <p class="co-legal">Al enviar aceptás los <a href="/terminos" target="_blank">Términos</a> y la <a href="/privacidad" target="_blank">Política de privacidad</a>. Tu pedido se confirma cuando la sucursal te responde por WhatsApp. El costo de delivery y los medios de pago se coordinan con la sucursal.</p>
+    </form>
+    <footer class="drawer__foot" data-co-foot>
+      <div class="drawer__total"><span>Total</span><b data-cart-total>Bs 0</b></div>
+      <button class="btn btn--wa btn--block btn--lg" data-co-send>Enviar pedido por WhatsApp</button>
+    </footer>
+    <div class="co-done" data-co-done hidden></div>
+  </aside>
+
+  <!-- ============ EVENT DIALOG ============ -->
+  <dialog class="sheet sheet--event" data-event aria-labelledby="ev-title">
+    <form class="sheet__in" data-event-form>
+      <button type="button" class="x" data-event-close aria-label="Cerrar">✕</button>
+      <div class="sheet__body">
+        <p class="eyebrow">Mesa o evento</p>
+        <h2 id="ev-title">Contanos tu plan</h2>
+        <div class="frow">
+          <label class="field"><span>Fecha</span><input type="date" name="date" required /></label>
+          <label class="field"><span>Personas</span><input type="number" name="guests" min="1" max="300" placeholder="Ej: 12" required /></label>
+        </div>
+        <label class="field"><span>Ocasión</span><input name="occasion" placeholder="Cumple, after office, equipo…" /></label>
+        <label class="field"><span>Sucursal</span><select name="branch" data-branch-select></select></label>
+        <div class="frow">
+          <label class="field"><span>Nombre</span><input name="name" required /></label>
+          <label class="field"><span>WhatsApp</span><input name="phone" inputmode="tel" placeholder="7xxxxxxx" required /></label>
+        </div>
+        <p class="co-err" role="alert" data-ev-err></p>
+        <button class="btn btn--wa btn--block btn--lg" type="submit">Consultar por WhatsApp</button>
+        <p class="co-legal">La reserva queda sujeta a confirmación de la sucursal.</p>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ============ CHAT ============ -->
+  <button class="chatfab" data-chat-open aria-label="Abrir Match·IA">
+    <img src="/assets/img/logo.png" alt="" width="40" height="40" /><span><b>Match·IA</b><small>¿Te ayudo a pedir?</small></span><i class="pulse" aria-hidden="true"></i>
+  </button>
+  <section class="chat" role="dialog" aria-modal="false" aria-labelledby="chat-title" data-chat hidden>
+    <header class="chat__head">
+      <img src="/assets/img/logo.png" alt="" width="40" height="40" />
+      <div><h2 id="chat-title">Match·IA</h2><small><i class="pulse" aria-hidden="true"></i> Asistente de pedidos</small></div>
+      <button class="x" data-chat-close aria-label="Cerrar chat">✕</button>
+    </header>
+    <div class="chat__log" data-chat-log aria-live="polite"></div>
+    <div class="chat__chips" data-chat-chips></div>
+    <form class="chat__form" data-chat-form>
+      <button type="button" class="mic" data-mic aria-label="Hablar" hidden><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+      <input data-chat-input placeholder="Escribí tu pedido…" autocomplete="off" aria-label="Mensaje" maxlength="600" />
+      <button class="send" aria-label="Enviar">➤</button>
+    </form>
+    <div class="voicebar" data-voicebar hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>
+      <span data-voice-status>Tocá el mic y hablá</span>
+      <label class="switch"><input type="checkbox" data-handsfree /><span>Manos libres</span></label>
+    </div>
+    <p class="chat__disc">Match·IA es una IA y puede equivocarse. Tus mensajes se procesan con un proveedor de IA para responderte; no compartas datos sensibles. <a href="/privacidad" target="_blank">Privacidad</a>.</p>
+  </section>
+
+  <!-- ============ CONSENT ============ -->
+  <div class="consent" role="dialog" aria-labelledby="consent-title" aria-live="polite" data-consent hidden>
+    <p id="consent-title"><b>Tu privacidad 🍔</b> Usamos almacenamiento de tu navegador para guardar tu pedido y, si querés, tus datos de entrega. No usamos cookies de publicidad ni rastreo. <a href="/privacidad">Más info</a></p>
+    <div class="consent__btns">
+      <button class="btn btn--line btn--sm" data-consent-set="essential">Solo lo esencial</button>
+      <button class="btn btn--ink btn--sm" data-consent-set="all">Aceptar</button>
+    </div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script src="/js/data.js"></script>
+  <script src="/js/app.js" defer></script>
+</body>
+</html>

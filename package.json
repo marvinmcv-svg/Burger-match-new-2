@@ -1,0 +1,13 @@
+{
+  "name": "burgermatch-web",
+  "private": true,
+  "description": "Burger Match website + Match·IA ordering assistant",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "openai": "^7.68.0"
+  }
+}
