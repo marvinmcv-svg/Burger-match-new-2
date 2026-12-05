@@ -49,36 +49,36 @@
       {
         id: "burgers", name: "Burgers", sized: true,
         items: [
-          { id: "cheese", name: "Cheese Burger", desc: "Cheddar y salsa Match.", simple: 45, doble: 55 },
-          { id: "bacon-cheese", name: "Bacon Cheese Burger", desc: "Cheddar, bacon y salsa Match.", simple: 52, doble: 62 },
-          { id: "americana", name: "Americana", desc: "Cheddar, lechuga, tomate y salsa Match.", simple: 52, doble: 62 },
+          { id: "cheese", name: "Cheese Burger", desc: "Cheddar y salsa Match.", simple: 45, doble: 55, img: "assets/menu/cheese.webp" }, // photo: reel Df3InxzvRgw ("cheeseburger")
+          { id: "bacon-cheese", name: "Bacon Cheese Burger", desc: "Cheddar, bacon y salsa Match.", simple: 52, doble: 62, img: "assets/menu/bacon-cheese.webp" }, // photo: reel Df3InxzvRgw ("bacon cheese")
+          { id: "americana", name: "Americana", desc: "Cheddar, lechuga, tomate y salsa Match.", simple: 52, doble: 62, img: "assets/menu/americana.webp" }, // photo: reel Df3InxzvRgw ("americana")
           { id: "munchies", name: "Munchies", desc: "Cheddar, bacon, cebolla crispy, salsa Match y salsa Smoke.", simple: 55, doble: 65 },
           { id: "la-bomba", name: "La Bomba", desc: "Cheddar, bacon, cebolla crispy, lechuga, tomate, salsa Match y salsa Smoke.", simple: 58, doble: 68 },
           { id: "fried-onion", name: "Fried Onion", desc: "Medallón smasheado, cheddar y cebolla smasheada.", simple: 49, doble: 59 },
           { id: "cuarto-libra", name: "1/4 de Libra", desc: "Cheddar, cebolla picada, pepinillos, mostaza y ketchup.", simple: 52, doble: 62 },
           { id: "mfcker", name: "M&F#cker", desc: "Cheddar, bacon, aros de cebolla y salsa Barbacoa, regular o picante.", simple: 58, doble: 68, spicy: true },
-          { id: "big-match", name: "Big Match", desc: "Cheddar, lechuga, pepinillos, cebolla picada y salsa Big Match.", doble: 68 },
+          { id: "big-match", name: "Big Match", desc: "Cheddar, lechuga, pepinillos, cebolla picada y salsa Big Match.", doble: 68, img: "assets/menu/big-match.webp", star: true }, // photo: reel DgOONFDPevg
           { id: "eggsplosion", name: "Eggsplosion", desc: "Cheddar, bacon, huevo poché, cebollita verde, salsa Baconnaise y pimienta molida.", simple: 55, doble: 65 },
           { id: "hey-honey", name: "Hey Honey", desc: "Cheddar, bacon, miel y pimienta molida.", simple: 55, doble: 65 },
           { id: "valverde-jr", name: "Valverde Jr.", desc: "Cheddar, jalapeños y salsa Valverde.", simple: 49, doble: 59, spicy: true },
           // New burger, Sep 2026: https://instagram.com/p/DdRvx8to2Gg + https://instagram.com/p/Dc9u85lvq_y
           // Price not public → shown as "precio en sucursal", not addable to the cart.
-          { id: "melosa", name: "La Melosa", desc: "Pan brioche, medallón de 120 g, mozzarella, mermelada de tocino y mayo japonesa. Con o sin jalapeños.", hot: true, ask: true },
+          { id: "melosa", name: "La Melosa", desc: "Pan brioche, medallón de 120 g, mozzarella, mermelada de tocino y mayo japonesa. Con o sin jalapeños.", hot: true, ask: true, img: "assets/menu/melosa.webp" },
         ],
       },
       {
         id: "chicken", name: "Chicken Series", tagline: "In chicken we trust",
         items: [
           { id: "honey-chick", name: "Honey Chick", desc: "3 piezas de chicken tenders, cheddar, bacon, pepinillos y salsa Miel Mostaza.", price: 47 },
-          { id: "chicken-tenders", name: "Chicken Tenders", desc: "5 piezas de chicken tenders y porción de papas regular.", price: 49 },
+          { id: "chicken-tenders", name: "Chicken Tenders", desc: "5 piezas de chicken tenders y porción de papas regular.", price: 49, img: "assets/menu/chicken-tenders.webp" }, // photo: reel DcRfbBAPCNJ
           { id: "cesar-salad", name: "Chicken César Salad", desc: "Lechuga fresca, chicken tenders, queso parmesano, cebolla crispy y salsa César.", price: 45 },
         ],
       },
       {
         id: "sides", name: "Heartbreakers",
         items: [
-          { id: "papas-r", name: "Papas fritas · regular", desc: "Porción regular.", price: 15 },
-          { id: "papas-c", name: "Papas fritas · para compartir", desc: "Porción para compartir.", price: 28 },
+          { id: "papas-r", name: "Papas fritas · regular", desc: "Porción regular.", price: 15, img: "assets/menu/papas.webp" }, // photo: reel DcRfbBAPCNJ
+          { id: "papas-c", name: "Papas fritas · para compartir", desc: "Porción para compartir.", price: 28, img: "assets/menu/papas.webp" },
           { id: "aros-r", name: "Aros de cebolla · regular", desc: "Porción regular.", price: 25 },
           { id: "aros-c", name: "Aros de cebolla · para compartir", desc: "Porción para compartir.", price: 48 },
         ],
@@ -134,7 +134,7 @@
 
     /* ---------------- BRANCHES [ADDR] [HOURS] [LT] ---------------- */
     branches: [
-      { id: "equipetrol", name: "Equipetrol", open: "11:00", close: "23:00", whatsapp: "59177616377", address: "Barrio Brígida, calle Dra. María de Boland", note: "Horario continuo" },
+      { id: "equipetrol", name: "Equipetrol", open: "11:00", close: "23:00", whatsapp: "59177616377", address: "Barrio Brígida, calle Dra. María de Boland", note: "Horario continuo", lat: -17.7549851, lng: -63.1967699, map: "assets/maps/equipetrol.webp" }, // coords: OpenStreetMap node "Burger Match - Equipetrol"
       { id: "beni", name: "Beni", open: "18:00", close: "23:00", whatsapp: "59177670931", address: "Av. Beni, entre 3er y 4to anillo, Plaza Hamacas Foodie" },
       { id: "radial-19", name: "Radial 19", open: "18:00", close: "23:00", whatsapp: "59169009600", address: "Av. Radial 19 casi 4to anillo" },
       { id: "la-chonta", name: "La Chonta", open: "18:00", close: "23:00", whatsapp: "59169130399", address: "Carretera Norte Km 8,5, entrada a La Chonta" },
@@ -212,7 +212,7 @@
     const out = {};
     for (const cat of BRAND.menu) {
       for (const it of cat.items) {
-        const base = { name: it.name, desc: it.desc, cat: cat.id, hot: !!it.hot, spicy: !!it.spicy };
+        const base = { name: it.name, desc: it.desc, cat: cat.id, hot: !!it.hot, spicy: !!it.spicy, img: it.img || null };
         if (it.ask) { out[it.id] = Object.assign({ id: it.id, price: null, kind: "main", size: null, ask: true }, base); continue; }
         if (cat.sized) {
           if (it.simple != null) out[it.id + "-s"] = Object.assign({ id: it.id + "-s", price: it.simple, kind: "main", size: "simple", family: it.id }, base, { name: it.name + " simple" });

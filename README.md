@@ -13,14 +13,18 @@ Producción: https://burgermatchbolivia-new.vercel.app
 
 ## Funciones
 
-- Ticker, header con menú en píldora, carrusel de 4 promos (Big Bag, Big Match, La Melosa, Hacela combo) con autoplay, swipe y video solo en el banner activo.
-- "¿Dónde querés tu pedido?" (delivery / pick-up + sucursal con estado en vivo).
-- Menú oficial con pestañas, simple/doble y botón **+** al carrito.
-- Combos, destacados, reels, Burger Matchers Club, historia y feed de Instagram.
-- **Embudo de WhatsApp en 4 pasos** (delivery, pick-up, mesa/evento o consulta) con un celular que muestra el mensaje en vivo. Al enviar abre `wa.me/<número de la sucursal elegida>` con el pedido armado y un código `BM-XXXXX`.
-- **Mi Match**: los últimos 3 pedidos quedan en el dispositivo; Match·IA los ofrece como "lo de siempre".
-- Sucursales con estado (abierto / cierra pronto / abre HH:MM), refrescado cada minuto en hora de Bolivia.
-- Animaciones: texto que entra palabra por palabra, imágenes con revelado por recorte, parallax, frase gigante que se mueve con el scroll, precios que cuentan, botones magnéticos, tarjetas con inclinación 3D. Todo respeta `prefers-reduced-motion`.
+- **Marca en amarillo y negro** (`#FFDF01` del logo + negro). El rojo de la Big Bag queda solo como acento puntual (etiqueta "Nueva", errores).
+- **Hero sin carrusel**: titular gigante, reel de la Big Match smasheándose, torre de clásicas y una barra rápida "Delivery / Pick-up + sucursal".
+- **Lo nuevo** en grilla tipo bento: Big Bag, La Melosa, Hacela combo y Big Match.
+- **Menú con fotos reales** (Cheese, Bacon Cheese, Americana, Big Match, La Melosa, Chicken Tenders, Papas) sacadas de los reels; el resto con tarjeta tipográfica de marca.
+- **Pestaña Combos**: cada burger en combo (papas regular + gaseosa, +Bs 22) con su precio simple y doble listo para agregar.
+- **Ficha de producto**: simple/doble, "Hacela combo", cantidad y total en vivo.
+- **Checkout en una sola pantalla**: carrito con sugerencia de combo, delivery o pick-up, sucursal con estado en vivo, horarios disponibles (lo antes posible o cada 30 min dentro del horario), nombre, WhatsApp, dirección o ubicación GPS, nota. Recuerda tus datos si lo aceptás. Abre WhatsApp de la sucursal con el pedido y un código `BM-XXXXX`.
+- **Barra flotante de pedido** con cantidad y total; "Repetir lo de siempre".
+- **Mesa o evento**: formulario corto que va al WhatsApp de la sucursal.
+- **Sucursales** con mapa (OpenStreetMap), estado, "Pedir acá", WhatsApp y "Cómo llegar"; fotos de adentro de BM.
+- **Avisos y legal**: banner de privacidad que pide consentimiento, páginas `/terminos` y `/privacidad`, avisos de precios, imágenes referenciales, alérgenos, delivery/pagos, IA y WhatsApp/Meta en menú, checkout, chat y footer.
+- **Rendimiento**: sin listeners de scroll (IntersectionObserver), barra de progreso con CSS scroll-driven, sin backdrop-filter ni blend modes en áreas grandes, videos solo mientras se ven. Scroll medido a 60 fps (p95 16 ms) en desktop.
 
 ## Match·IA
 
@@ -78,6 +82,8 @@ Esto no es público, así que no está en el sitio ni en el asistente:
 - **Costo de delivery** y zonas de cobertura.
 - **Medios de pago** aceptados.
 - **Número de call center** general (hoy las consultas generales van a BM Equipetrol).
+- **Fotos de cada local** (fachada o interior) para las tarjetas de sucursales: agregalas como `photo` en `js/data.js`.
+- **Razón social / NIT** si querés que figuren en Términos y Privacidad, y una revisión legal de esos textos.
 - **Alérgenos** de cada producto.
 - Si los precios del menú (tomados del menú de BM Equipetrol) son iguales en todas las sucursales.
 
